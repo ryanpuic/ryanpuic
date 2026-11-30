@@ -7,7 +7,7 @@ Now as a Computer Science student studying at UIC, I intend to continue this pas
 
 Languages: C, C++, Python, JavaScript, HTML/CSS.
 
-This profile serves as a portfolio for all of my past and current projects. Please feel free to check out some of my projects linked below!
+This profile serves as a portfolio for all of my past and current projects. Please feel free to check out some of my projects linked and pinned below!
 
 ## Table of Contents (Project List)
 
