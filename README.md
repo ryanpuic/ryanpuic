@@ -11,6 +11,6 @@ This profile serves as a portfolio for all of my past and current projects. Plea
 
 ## Table of Contents (Project List)
 
-- 
+- [Python Racing Game (Using Turtle Library)](https://github.com/ryanpuic/Racing-Game-in-Python-using-Turtle): This was my final project submission for CS 111 at UIC. Made a fully functional game (UI included) with 2 other members using Python's built-in turtle library.
 
 - 
