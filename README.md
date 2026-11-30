@@ -5,8 +5,6 @@ About me: I've always been hyper-curious when it came to technology, and have al
 
 Now as a Computer Science student studying at UIC, I intend to continue this passion of working with software here in Chicago, currently learning and working on projects related to Data Structures, Language/Software Design, and Machine Organization - and as I approach graduation, focusing more on Software Engineering, Artificial Intelligence, and Machine Learning. 
 
-I hope to hone and apply my skills as part of a Chicago-based team working on software-based solutions.
+This profile serves as a portfolio for all of my past and current projects. Please feel free to browse some of my work through my 'Projects' profile tab!
 
 Languages: C, C++, Python, JavaScript, HTML, CSS.
-
-Academic: Data Structures, Mathematical Foundations in Computing, Program Design.
